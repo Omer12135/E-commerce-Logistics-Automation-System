@@ -67,3 +67,7 @@ Contact me on LinkedIn; I'm ready to help you with all kinds of automation. "htt
 
 Important Note
 - This repository shares system architecture and implementation overview. Production source code is not publicly available.
+
+
+This repository showcases the architecture and implementation overview of a logistics automation system.
+Production code is not published here to protect client IP, but the documented system demonstrates real-world design and workflow patterns.
